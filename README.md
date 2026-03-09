@@ -4,7 +4,7 @@ SOC Threat Intelligence Scanner
 A lightweight SOC investigation tool that scans domains or IP addresses using multiple threat intelligence sources to quickly assess risk indicators.
 
 Live Demo:
-https://threat-scanner--areyhya.replit.app/
+(https://security-enrichment-engine--areyhya.replit.app)
 
 Features:
 - Domain and IP threat scanning
